@@ -27,8 +27,8 @@ export const useOverviewInsights = (workspaceId, appId, decisionId) => {
     fetchData();
   }, [fetchData]);
 
-  const filters = data?.[0]?.data?.filters;
-  const insights = data?.[0]?.data?.insights || [];
+  const filters = data?.data?.filters;
+  const insights = data?.data?.insights || [];
   const goalInsights = insights.filter((insight) => insight.overviewCategory === "goal-metrics");
   const causalInsights = insights.filter((insight) => insight.overviewCategory === "causal-insights");
 
