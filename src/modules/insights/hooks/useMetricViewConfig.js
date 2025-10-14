@@ -26,7 +26,7 @@ export const useMetricViewConfig = (workspaceId, appId, decisionId) => {
     setError(null);
 
     getAppDecisionMetricView(workspaceId, appId, decisionId)
-      .then(([data]) => {
+      .then((data) => {
         if (!data || !data.data) {
           console.warn("No metric view config data received");
           setMetricConfig(null);
