@@ -35,7 +35,7 @@ export const DimensionFilters = ({ filters, workspaceId, tenantId, onFilterChang
     })();
   }, [filters, workspaceId, tenantId]);
 
-  if (!filters) return null;
+  if (!filters || Object.keys(filters).length === 0) return null;
 
   return (
     <div className="flex flex-wrap gap-4 mb-4 bg-gray-50 p-3 rounded-md border border-gray-200">
